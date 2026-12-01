@@ -1,0 +1,15 @@
+# Godot 4+ specific ignores
+.godot/
+*.translation
+export_presets.cfg
+
+# Imported files
+.import/
+
+# Mono
+.mono/
+data_*/
+
+# System
+.DS_Store
+*.tmp
